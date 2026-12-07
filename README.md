@@ -79,7 +79,9 @@ The dataset contains 100 sample customer records with the following information:
 - Customer income analysis
 
 ## Author
+Vijay Sonpure
+
 Data Analytics Mini Project
 
 ## Project Status
-Dataset and SQL setup completed. Python analysis and Power BI dashboard are planned next.
+Dataset and SQL setup completed. Python analysis.
